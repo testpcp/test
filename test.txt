@@ -1,0 +1,7 @@
+This is a simple test text file.
+
+It contains multiple lines to verify that file creation works properly.
+
+Line 1: Testing
+Line 2: File creation
+Line 3: Success!
